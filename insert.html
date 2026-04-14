@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+  <h2>🌤 Weather App</h2>
+
+  <div class="search">
+    <input type="text" placeholder="Enter city name" id="cityInput">
+    <button onclick="getWeather()">Search</button>
+  </div>
+
+  <div class="error" id="error">City not found!</div>
+
+  <div class="weather" id="weather">
+    <h3 id="city"></h3>
+    <h1 id="temp"></h1>
+    <p id="desc"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
